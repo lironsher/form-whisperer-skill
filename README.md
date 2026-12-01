@@ -37,6 +37,10 @@ Everything happens in the conversation. The skill installs nothing, runs no code
 
 A separate open-source web app that writes the answers onto the original form for printing lives in its own repository: https://github.com/lironsher/form-whisperer
 
+## Privacy
+
+The plugin collects nothing and sends nothing to any service. See the [Privacy policy](https://github.com/lironsher/form-whisperer-skill/blob/main/PRIVACY.md).
+
 ## License
 
 MIT
