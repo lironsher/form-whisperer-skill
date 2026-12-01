@@ -1,7 +1,7 @@
 {
   "name": "form-whisperer",
-  "description": "Fill in any paper or PDF form by conversation: reads a form it has never seen, asks simple questions, finds the benefits hidden in the small print, and hands back exactly what to write in each box.",
-  "version": "1.0.3",
+  "description": "Fill in any paper or PDF form by conversation, such as Israeli tax form 101 (טופס 101): reads a form it has never seen, asks simple questions in Hebrew or any language, finds the tax credits and benefits hidden in the small print, and hands back exactly what to write in each box.",
+  "version": "1.0.4",
   "author": {
     "name": "Liron Sher"
   },
@@ -9,9 +9,23 @@
   "repository": "https://github.com/lironsher/form-whisperer-skill",
   "license": "MIT",
   "keywords": [
-    "accessibility",
+    "טופס 101",
+    "form 101",
+    "tofes 101",
+    "israel",
+    "hebrew",
+    "עברית",
+    "מס הכנסה",
+    "income tax",
+    "נקודות זיכוי",
+    "tax credits",
+    "כרטיס עובד",
+    "זכויות",
+    "טפסים",
     "forms",
     "pdf",
-    "hebrew"
+    "accessibility",
+    "נגישות",
+    "bureaucracy"
   ]
 }

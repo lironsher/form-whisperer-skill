@@ -4,6 +4,12 @@ Fill in any paper or PDF form by conversation instead of box by box.
 
 Forms are a wall for many people: older people, new immigrants, people with low vision or a cognitive disability, and anyone facing a tax form in January. A form asks hundreds of questions in its own order and vocabulary. A person tells one story.
 
+## טופס 101 בלי כאב ראש
+
+בינואר כל שכיר בישראל ממלא טופס 101. מעלים את הטופס, עונים על כמה שאלות פשוטות בעברית, ומקבלים בדיוק מה לכתוב בכל משבצת, אילו נקודות זיכוי מגיעות לכם ומה לצרף. בלי לחכות למשאבי אנוש.
+
+Every January, employees in Israel fill in tax form 101. Share the form, answer a few plain questions in Hebrew, and get exactly what to write in each box, which tax credit points you qualify for, and what to attach. It works the same way on any other form.
+
 ## Install
 
 ```

@@ -1,6 +1,6 @@
 ---
 name: form-whisperer
-description: Fill in a paper or PDF form by conversation instead of box by box. Use when someone shares a form (PDF, scan or phone photo) and wants help filling it, says a form is confusing or overwhelming, asks what a form wants from them, or is helping a parent, a new immigrant or someone with low vision deal with bureaucracy. Reads a form it has never seen, asks simple questions one at a time, finds the benefits the small print grants, and hands back a sheet of exactly what to write in each box.
+description: Fill in a paper or PDF form by conversation instead of box by box. Use when someone shares a form (PDF, scan or phone photo), for example Israeli tax form 101 (טופס 101), and wants help filling it, says a form is confusing or overwhelming, asks what a form wants from them, or is helping a parent, a new immigrant or someone with low vision deal with bureaucracy. Reads a form it has never seen, asks simple questions one at a time, finds the benefits the small print grants, and hands back a sheet of exactly what to write in each box.
 ---
 
 # Form Whisperer
